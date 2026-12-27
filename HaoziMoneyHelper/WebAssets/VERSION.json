@@ -1,0 +1,10 @@
+{
+  "version": "32.0.0",
+  "short": "v32.0",
+  "build": 3400,
+  "asset_rev": "32.0.0",
+  "sync_schema": 2700,
+  "min_peer_schema": 2500,
+  "cache_epoch": "32.0.0-r1",
+  "release_date": "2026-12-25"
+}
